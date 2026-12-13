@@ -1,0 +1,6 @@
+name: quick-archive
+version: 0.2.0
+description: "One-click archive icon on chat rows, auto-archive a chat when its PR is merged (per-chat opt-out), and remove the chat's git worktree when it is archived."
+author: dudkin-garage
+provides_hooks:
+  - on_session_delete
