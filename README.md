@@ -10,7 +10,7 @@ Desktop plugins for the [Hermes](https://hermes-agent.nousresearch.com) app.
 
 ## Install
 
-Copy a plugin folder into `<HERMES_HOME>/desktop-plugins/` (Windows: `%LOCALAPPDATA%\hermes\desktop-plugins\`,
+Hermes Market → *Install from Git* → paste `dudkin-garage/dudes-hermes-plugins/<plugin>` (e.g. `.../quick-archive`). Or copy a plugin folder into `<HERMES_HOME>/desktop-plugins/`
 macOS/Linux: `~/.hermes/desktop-plugins/`). The app hot-loads it; if not, run **Reload desktop plugins** from the command palette.
 Enable/disable under Settings → Plugins.
 
