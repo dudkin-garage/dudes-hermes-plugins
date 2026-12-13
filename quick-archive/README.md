@@ -2,6 +2,8 @@
 
 One-click archive for the Hermes desktop app. Hover any chat row in the sidebar and click the archive icon that appears next to the ⋯ menu. No more ⋯ → Archive.
 
+![quick-archive: archive icon next to the ⋯ menu on hover](assets/screenshot.png)
+
 ## Install
 
 **From Git (recommended):** Hermes Market → *Install from Git* → paste
