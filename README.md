@@ -6,7 +6,7 @@ Desktop plugins for the [Hermes](https://hermes-agent.nousresearch.com) app.
 
 | Plugin | What it does |
 |---|---|
-| [`quick-archive`](quick-archive) | One-click archive icon on hover of each chat row in the sidebar. |
+| [`quick-archive`](quick-archive) | One-click archive icon on chat rows, auto-archive on PR merge (per-chat opt-out), worktree removal on archive. |
 
 ## Install
 
