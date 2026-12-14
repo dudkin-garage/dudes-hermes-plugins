@@ -334,6 +334,8 @@ function start() {
 export default {
   id: ID,
   name: 'Quick Archive',
+  description:
+    'One-click archive icon on chat rows, auto-archive a chat when its PR is merged (per-chat opt-out), and worktree cleanup on archive.',
   register(ctx) {
     start()
     ctx.register({
